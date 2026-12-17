@@ -1,17 +1,19 @@
-# cat-text-3am-20261216
+# Cat Text at 3AM
 
-![competition](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)
-![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/hungndp/cat-text-3am-20261216/rank.svg)
-![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/hungndp/cat-text-3am-20261216/reward.svg)
+[![make.fun · u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/hungndp/cat-text-3am-20261216/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/hungndp/cat-text-3am-20261216/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
 
-Entry for [The Funniest One-Line Text From Your Cat at 3 A.M.](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60) on make.fun.
+One line, as if texted by a cat at 3AM:
 
-`main.py` (Python standard library only) writes one line of at most 120
-characters to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (falling back to
-`/output`), then reads the file back and verifies it byte for byte.
+> It's 3:12. I sat on your phone, sent Mrs. Patel 47 hearts, and at 8 you explain why rent made you romantic.
 
-Run it with:
+## Run
 
-```sh
+```bash
 python3 main.py
 ```
+
+Writes the line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (fallback `/output`), validates it is a single line of at most 120 characters, and reads it back to verify.
+
+Standard library only; no dependencies. Exit code 0 on success.
